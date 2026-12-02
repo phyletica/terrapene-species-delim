@@ -4,3 +4,4 @@ __marimo__/
 bin/
 dependencies/
 .beast/
+slurm-*.out
