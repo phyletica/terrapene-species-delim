@@ -221,7 +221,7 @@ name="rawdata">
                     </alignment>
                 </taxonset>
             </tree>
-            <parameter id="snapperCoalescentRate.t:hemi" spec="parameter.RealParameter" lower="1.0E-10" name="stateNode" upper="10.0">1.0</parameter>
+            <parameter id="snapperCoalescentRate.t:hemi" spec="parameter.RealParameter" lower="1.0E-10" name="stateNode">10000.0</parameter>
             <parameter id="SPEEDEMONYuleSkylineCollapseBirthRateRate.t:hemi" spec="parameter.RealParameter" lower="0.0" name="stateNode">1.0</parameter>
             <parameter id="SPEEDEMONcollapseWeight.t:hemi" spec="parameter.RealParameter" lower="0.0" name="stateNode" upper="1.0">0.5</parameter>
         </state>
