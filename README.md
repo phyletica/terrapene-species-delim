@@ -66,6 +66,35 @@ Our goal was to test the species delimitation hypotheses proposed by
 [Martin et al. (2021)](https://doi.org/10.1111/1755-0998.13350)
 by reanalyzing their data using SPEEDEMON.
 
+## Getting the box turtle data
+
+We downloaded the
+[Dryad archive](https://doi.org/10.5061/dryad.xgxd254fc)
+associated with the Martin et al. (2021) paper.
+The file `data/run1-from-dryad-martin-et-al-2021.xml` is
+a copy of the following file from archive downloaded from Dryad:
+
+-   `box_mecr_uml/speciesDelim/BFD/inputFiles/xmlFiles/run1.xml`
+
+We used the `scripts/convert_terrapene_data.sh` script to convert the SNP data
+in the 
+`data/run1-from-dryad-martin-et-al-2021.xml`
+into nexus format.
+The nexus file created by the `convert_terrapene_data.sh` script is located at
+`data/terrapene.nex`.
+This is the file we imported into beauti to create the XML file for the
+SPEEDEMON analyses.
+
+## Setting up BEAST XML file
+
+We used `bin/beauti` to setup the XML file for the BEAST2 SPEEDEMON analysis.
+We used the snapper template and the `data/terrapene.nex` alignment. 
+We use the settings from
+[Douglas and Bouckaert (2022)](https://doi.org/10.1038/s42003-022-03723-z)
+as a guide and tried to choose reasonable settings for the priors.
+We saved the XML file from beauti as `data/terrapene-epsilon-0001.xml`.
+Please see this file for the full configuration of the SPEEDEMON analyses.
+
 # License
 
 This work is marked <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/zero.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
