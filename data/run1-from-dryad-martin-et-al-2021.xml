@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><beast beautitemplate='SNAPP' beautistatus='' namespace="beast.core:beast.evolution.alignment:beast.evolution.tree.coalescent:beast.core.util:beast.evolution.nuc:beast.evolution.operators:beast.evolution.sitemodel:beast.evolution.substitutionmodel:beast.evolution.likelihood" required="BEAST v2.5.2:SNAPP v1.4.2" version="2.5">
+
+
+    <data id="BOX_popFilt_biallelic_variant_withOG" dataType="integer" name="rawdata">
+                    <sequence id="seq_CG_CLGU01" taxon="CG_CLGU01" totalcount="3" value="00210002000000021002200000002002202020000202000000210000002120000000002200002000220200022002020020200020202000000020200000000000002000202002201000220200000211200220120000220000020"/>
+                    <sequence id="seq_CG_CLGU02" taxon="CG_CLGU02" totalcount="3" value="00220002000000022002200000002002202020000202000000200002002020000000002200002000220200021002020020200020202000000020200000000000002000202002200000220200000201200220220010220000000"/>
+                    <sequence id="seq_CG_CLGU03" taxon="CG_CLGU03" totalcount="3" value="00210002000000022002200000002002202020000202000000210000002220000000002200002000220200022002020020200020202000000020200000000000202000202002102000220200000220200220120020220000000"/>
+                    <sequence id="seq_CH_BX1191" taxon="CH_BX1191" totalcount="3" value="00000000000020000010200000220200000000220000000000000000000002020020000002000000000000000000000000000000000000001000000000002000000000000000000000000000000000010000000200000000200"/>
+                    <sequence id="seq_CH_BX1193" taxon="CH_BX1193" totalcount="3" value="00000000000020000020200000120100000000120000100000000000000002020010000002000000000000000000000000000000000000001200000000002000000000000000000000000000000000020000000100000000200"/>
+                    <sequence id="seq_DS_BX1213" taxon="DS_BX1213" totalcount="3" value="20000000020000200102020000000000000000000002020002000020020000002100002000000202000000000010002000001200000212020000012000000000000020000000020220000002102002000002000000000000000"/>
+                    <sequence id="seq_DS_BX88" taxon="DS_BX88" totalcount="3" value="20000000010000200102000000000000000000000002120002000000020000002000002000000222000000000020002000002200000222110001022001000010000020000000020220000002002002000002010001000000000"/>
+                    <sequence id="seq_DS_BX94" taxon="DS_BX94" totalcount="3" value="20000000000000200002000000000000000000000001220002000010020000002000002000000212000000000020002000002200000222110000012000000000000020020000020210000002102002000002010001000000000"/>
+                    <sequence id="seq_DS_BXDS02" taxon="DS_BXDS02" totalcount="3" value="20000000010000200102000000000000000000000002220002000010020000001000002000000212000000000010002000002200000222000000022000000010000020010000020220000001102002000002010002000000000"/>
+                    <sequence id="seq_EA_BX101" taxon="EA_BX101" totalcount="3" value="000000000000000000000000000100000000000000010?20000000000000000001020000?10000000020020000001000100?000000000000000000000000000000000000000000001000001001000000?000000000000100000"/>
+                    <sequence id="seq_EA_BX316" taxon="EA_BX316" totalcount="3" value="00000?0000002?0?000000000002000000000000000011100000001000000000000100000001002000?001000000000000000000000?00002000000000000000000000000000000000000010000000000001000000000200000"/>
+                    <sequence id="seq_EA_BX320" taxon="EA_BX320" totalcount="3" value="0?0000?0000000000000?000000200000001000?0?0000100000001010000000000100000001000000200100000020001000000000000000020000000000000000000000000000000000?000000000000000000000000000000"/>
+                    <sequence id="seq_EA_BX321" taxon="EA_BX321" totalcount="3" value="00000000000000000000000000010000000100000100100000000000000000000101000000000000001000000000100010000000000000000001000000001000000000000000000000000000100000?00000000000000000000"/>
+                    <sequence id="seq_EA_BXEA02_36x2" taxon="EA_BXEA0236x2" totalcount="3" value="0000000001000000000?0?00000?000?00000000000110000000000000000002000000000?000010?0100000?00?0000020000000000000020000?000000?000000000000000000000?00010000000000000000000000010001"/>
+                    <sequence id="seq_FL_BX683" taxon="FL_BX683" totalcount="3" value="00000200000000000000200000100000010000000002000000000000200000200000120000100000000000000200000000000000000000002202000000000000000000000200000000000000000000000000000000000020000"/>
+                    <sequence id="seq_FL_BX937" taxon="FL_BX937" totalcount="3" value="00000200000000000000000000200000020000000022000000000000000000200000220000000000001000000200000100000000000000001201000000000000000000000200000000000000100000000000002000000022000"/>
+                    <sequence id="seq_FL_BXFL01" taxon="FL_BXFL01" totalcount="3" value="00000200000001000000000200200020010200000002000000000000200000200000120000000000001000000200000000000000000000000202000000200200000000000120000000000000000000000000000000000021000"/>
+                    <sequence id="seq_FL_BXFL04" taxon="FL_BXFL04" totalcount="3" value="00000100000000000000100000200010000100000022000000010000100000200000120000200000000000000200000000000000000000000202000000100000020000000110000000000000000000000000000000000021000"/>
+                    <sequence id="seq_GUFL_BX684" taxon="GUFL_BX684" totalcount="3" value="0?000000000220000000200000220000000000000000002000000000000000100001000000000000002000000000000020000000000000002001000000000000000000?00000000000000020000000000000000000000?00000"/>
+                    <sequence id="seq_GUFL_BX685" taxon="GUFL_BX685" totalcount="3" value="0000000000020000000010000021000000000000000010200000000000000000000000000000001000000000000000000000000000000?001002000000002100000000000000000000000010000000000?00000000000000000"/>
+                    <sequence id="seq_GUFL_BXGU32" taxon="GUFL_BXGU32" totalcount="3" value="00000020000200000000200000220000002000000?00102000000000000000200000000000000000000000000000000000000000000000001000000000000100000000000000000000000?10020000000000000000000000000"/>
+                    <sequence id="seq_GUFL_BXGU36_AA14" taxon="GUFL_BXGU36AA14" totalcount="3" value="010000000002000000?020000022000000000000000010200000000000?00010?000000000020000002000000000000?000001000?000000100200000000000000000000000000000000001002?0???00000000000000000000"/>
+                    <sequence id="seq_GUFL_BXGU38_502" taxon="GUFL_BXGU38502" totalcount="3" value="0100200001000100000??0000?000000000000?00000?100000200100000002001000000020000000000?0010010000200000?000000000000020?0020010000?0000201000000002000000000000000100?000?00000000000"/>
+                    <sequence id="seq_GUMS_BXGU48_T62" taxon="GUMS_BXGU48T62" totalcount="3" value="000000100020200000?000000002000000000000000000000000020000?00000010100000000000000000000000000000000020002000000100000000?0000000000000000000000010000000000000000000000?00000?0?00"/>
+                    <sequence id="seq_GUMS_BXGU49_T66" taxon="GUMS_BXGU49T66" totalcount="3" value="0000000000100000000000?00012000000000000000000000000000?000000200001000?00000000000010000000?00000000000000000000000000000?000?000000000?000000002?00?000000?0002000000000?00000200"/>
+                    <sequence id="seq_GUMS_BXGU68_AA42" taxon="GUMS_BXGU68AA42" totalcount="3" value="00?000000020210000001000?00200000000?02000001?00000100000000000000000000000000200000000000?0000?00000200000000000000000000010000000000000000000000000020000000000000000000002000100"/>
+                    <sequence id="seq_GUMS_BXGU69_AA43" taxon="GUMS_BXGU69AA43" totalcount="3" value="00000?10001001000000100000020000000000000000200?000000000000?0100001000001010000000?00000000000000000100000000001000000000010?0000000000000?0000?00000000?000?00100?000000000000100"/>
+                    <sequence id="seq_GUMS_BXGU77_AA51" taxon="GUMS_BXGU77AA51" totalcount="3" value="0?0000000?002000000000000012000000000010000010000001000000000?11000000000100?01000000000000000000000000001000?002001000000010000000000000000000001000010000000?0?000000000000000200"/>
+                    <sequence id="seq_MX_BX1194" taxon="MX_BX1194" totalcount="3" value="00000000000000000100000010000000000001202100000120012000000000200000000000000000000020000000000200010101000000000000000020000000000002000000000000000000000000000000000000000000001"/>
+                    <sequence id="seq_MX_BX1195" taxon="MX_BX1195" totalcount="3" value="00000000000002000000000022000000000002000000100021012000000000200000000001000000000020000000000200010201000000000000000220020000000002000000000000000000000000000000000000000000001"/>
+                    <sequence id="seq_MX_BX1196" taxon="MX_BX1196" totalcount="3" value="00000000000000000000000011000000000000200100010220022020000000200000000000000000000010000000000200020202000000000000000020020000000002000000000000000000000000000000000000000000002"/>
+                    <sequence id="seq_ON_BX491" taxon="ON_BX491" totalcount="3" value="2000000000000020?00200000000000000000000000222?00200002002000000020000201000022200000000000000200000020000022221000002200000001000002000000002022000000?0020020?0002020000000000000"/>
+                    <sequence id="seq_ON_BX495" taxon="ON_BX495" totalcount="3" value="2000000002000?200202000000000000000000000002220002000010020000000200002000000222000000000000002000000200000222011000022000000020000020000000000220000001102002000002020000?00000000"/>
+                    <sequence id="seq_ON_BX497" taxon="ON_BX497" totalcount="3" value="200000001200002001020000000000000000000000022200?2000020020000000200002000000222000000000020002000000200000221011000012000000010000020000000000210000001002002000002020000000000000"/>
+                    <sequence id="seq_ON_BX580" taxon="ON_BX580" totalcount="3" value="2000000020000020000200000000?000000000000002210002000010020000001100002000000222000?0000?020002000000200000221200?000120000000000000200100000202100000022?2002000002010000000000000"/>
+                    <sequence id="seq_ON_BX588" taxon="ON_BX588" totalcount="3" value="20?00000010000200002000000000000000000000002220002000000020?00002100?02000000202000000000020002000000200000022200000012002000010000020010000000220000002102002000002000000000000000"/>
+                    <sequence id="seq_TT_BX223" taxon="TT_BX223" totalcount="3" value="020000000100010000000000000100000000002000010000000010?0000000200000000000000010000000?00000000200000200000000002002000020000002000202000000000000002000100000000000000000000000001"/>
+                    <sequence id="seq_TT_BX225" taxon="TT_BX225" totalcount="3" value="0000000002000000000001200000000?000000?00000100000?2102000000020000000000100000000000020000000020000010100000000100100002001000000000200000000000000000010000000000000?000?00000000"/>
+                    <sequence id="seq_TT_BX227" taxon="TT_BX227" totalcount="3" value="01000000010001000000001000010000000000000000200000020020000000100100000002000000000010010010000200000100000000002000000010000000000002010000000010000000000000000000000000000000000"/>
+                    <sequence id="seq_TT_BX228" taxon="TT_BX228" totalcount="3" value="00000?000000000000000100000000000000000?0001010000010010000000200000000001000000000010000020000200000200000000001001000020000000000002000000000010000000100000000000000000000000000"/>
+                    <sequence id="seq_TT_BX507" taxon="TT_BX507" totalcount="3" value="00000000020010000000001000000000000000000000?00000020000000000200100000?210100100000000200000002000000000?000?000002010010010000000002000000000000000000100000000000000000000000000"/>
+                </data>
+
+
+    
+
+
+    
+
+
+    
+<map name="Uniform" >beast.math.distributions.Uniform</map>
+<map name="Exponential" >beast.math.distributions.Exponential</map>
+<map name="LogNormal" >beast.math.distributions.LogNormalDistributionModel</map>
+<map name="Normal" >beast.math.distributions.Normal</map>
+<map name="Beta" >beast.math.distributions.Beta</map>
+<map name="Gamma" >beast.math.distributions.Gamma</map>
+<map name="LaplaceDistribution" >beast.math.distributions.LaplaceDistribution</map>
+<map name="prior" >beast.math.distributions.Prior</map>
+<map name="InverseGamma" >beast.math.distributions.InverseGamma</map>
+<map name="OneOnX" >beast.math.distributions.OneOnX</map>
+
+<run spec='beast.inference.PathSampler' 
+	chainLength="300000" 
+	alpha='0.3'
+	rootdir='temp'
+	burnInPercentage='0' 
+	preBurnin="200000" 
+	deleteOldLogs='true' 
+	nrOfSteps='48'>
+	cd $(dir)
+	java -cp $(java.class.path) beast.app.beastapp.BeastMain $(resume/overwrite) -java -seed $(seed) beast.xml
+
+<mcmc id="mcmc" spec="MCMC" chainLength="300000" preBurnin="200000" storeEvery="1000">
+    <state id="state" storeEvery="1000">
+        <stateNode id="Tree.BOX_popFilt_biallelic_variant_withOG" spec="beast.util.ClusterTree" clusterType="upgma" nodetype="snap.NodeData">
+            <taxa id="snap.BOX_popFilt_biallelic_variant_withOG" spec="snap.Data" dataType="integerdata">
+                <rawdata idref="BOX_popFilt_biallelic_variant_withOG"/>
+                 <taxonset id="CG" spec="TaxonSet">
+                    <taxon id="CG_CLGU02" spec="Taxon"/>
+                    <taxon id="CG_CLGU01" spec="Taxon"/>
+                    <taxon id="CG_CLGU03" spec="Taxon"/>
+                </taxonset>
+				<taxonset id="East" spec="TaxonSet">
+                    <taxon id="TT_BX225" spec="Taxon"/>
+                    <taxon id="TT_BX228" spec="Taxon"/>
+                    <taxon id="TT_BX223" spec="Taxon"/>
+                    <taxon id="TT_BX227" spec="Taxon"/>
+                    <taxon id="TT_BX507" spec="Taxon"/>
+                    <taxon id="GUFL_BX685" spec="Taxon"/>
+                    <taxon id="GUFL_BXGU38502" spec="Taxon"/>
+                    <taxon id="GUFL_BXGU36AA14" spec="Taxon"/>
+                    <taxon id="GUFL_BXGU32" spec="Taxon"/>
+                    <taxon id="GUFL_BX684" spec="Taxon"/>
+                    <taxon id="GUMS_BXGU68AA42" spec="Taxon"/>
+                    <taxon id="GUMS_BXGU69AA43" spec="Taxon"/>
+                    <taxon id="GUMS_BXGU48T62" spec="Taxon"/>
+                    <taxon id="GUMS_BXGU49T66" spec="Taxon"/>
+                    <taxon id="GUMS_BXGU77AA51" spec="Taxon"/>
+                    <taxon id="CH_BX1191" spec="Taxon"/>
+                    <taxon id="CH_BX1193" spec="Taxon"/>
+                    <taxon id="FL_BX683" spec="Taxon"/>
+                    <taxon id="FL_BXFL01" spec="Taxon"/>
+                    <taxon id="FL_BX937" spec="Taxon"/>
+                    <taxon id="FL_BXFL04" spec="Taxon"/>
+                    <taxon id="MX_BX1194" spec="Taxon"/>
+                    <taxon id="MX_BX1196" spec="Taxon"/>
+                    <taxon id="MX_BX1195" spec="Taxon"/>
+                    <taxon id="EA_BX321" spec="Taxon"/>
+                    <taxon id="EA_BX320" spec="Taxon"/>
+                    <taxon id="EA_BX101" spec="Taxon"/>
+                    <taxon id="EA_BXEA0236x2" spec="Taxon"/>
+                    <taxon id="EA_BX316" spec="Taxon"/>
+                </taxonset>
+                <taxonset id="West" spec="TaxonSet">
+                    <taxon id="ON_BX580" spec="Taxon"/>
+                    <taxon id="ON_BX588" spec="Taxon"/>
+                    <taxon id="ON_BX497" spec="Taxon"/>
+                    <taxon id="ON_BX491" spec="Taxon"/>
+                    <taxon id="ON_BX495" spec="Taxon"/>
+                    <taxon id="DS_BX1213" spec="Taxon"/>
+                    <taxon id="DS_BXDS02" spec="Taxon"/>
+                    <taxon id="DS_BX88" spec="Taxon"/>
+                    <taxon id="DS_BX94" spec="Taxon"/>
+                </taxonset>
+            </taxa>
+            <parameter id="RealParameter.0" lower="0.0" name="clock.rate" upper="0.0">1.0</parameter>
+        </stateNode>
+        <parameter id="coalescenceRate" dimension="19" name="stateNode">2736.4086</parameter>
+    </state>
+
+    <distribution id="posterior" spec="util.CompoundDistribution">
+        <distribution id="prior" spec="util.CompoundDistribution">
+            <distribution id="snapprior.BOX_popFilt_biallelic_variant_withOG" spec="snap.likelihood.SnAPPrior" coalescenceRate="@coalescenceRate" rateprior="gamma" tree="@Tree.BOX_popFilt_biallelic_variant_withOG">
+                <parameter id="alpha" estimate="false" lower="0.0" name="alpha">0.18272125</parameter>
+                <parameter id="beta" estimate="false" lower="0.0" name="beta">250.0</parameter>
+                <parameter id="kappa" estimate="false" lower="0.0" name="kappa">1.0</parameter>
+                <parameter id="lambda" estimate="false" lower="0.0" name="lambda">196.5038</parameter>
+            </distribution>
+        </distribution>
+        <distribution id="likelihood" spec="util.CompoundDistribution">
+            <distribution id="treeLikelihood.BOX_popFilt_biallelic_variant_withOG" spec="snap.likelihood.SnAPTreeLikelihood" data="@snap.BOX_popFilt_biallelic_variant_withOG" non-polymorphic="false" pattern="coalescenceRate" tree="@Tree.BOX_popFilt_biallelic_variant_withOG">
+                <siteModel id="MutationSiteModel.BOX_popFilt_biallelic_variant_withOG" spec="SiteModel">
+                    <parameter id="mutationRate" estimate="false" name="mutationRate">1.0</parameter>
+                    <parameter id="shape" estimate="false" name="shape">2.0</parameter>
+                    <parameter id="proportionInvariant" estimate="false" name="proportionInvariant">0.0</parameter>
+                    <substModel id="MutationModel" spec="snap.likelihood.SnapSubstitutionModel" coalescenceRate="@coalescenceRate">
+                        <parameter id="u" estimate="false" lower="0.0" name="mutationRateU">1.0</parameter>
+                        <parameter id="v" lower="0.0" name="mutationRateV">1.0</parameter>
+                    </substModel>
+                </siteModel>
+            </distribution>
+        </distribution>
+    </distribution>
+
+    <operator id="NodeSwapper" spec="snap.operators.NodeSwapper" tree="@Tree.BOX_popFilt_biallelic_variant_withOG" weight="0.5"/>
+
+    <operator id="NodeBudger" spec="snap.operators.NodeBudger" size="0.5" tree="@Tree.BOX_popFilt_biallelic_variant_withOG" weight="0.5"/>
+
+    <operator id="TreeScaler" spec="snap.operators.ScaleOperator" scaleFactor="0.25" tree="@Tree.BOX_popFilt_biallelic_variant_withOG" weight="0.5"/>
+
+    <operator id="GammaMover" spec="snap.operators.GammaMover" coalescenceRate="@coalescenceRate" scale="0.5" weight="8.0"/>
+
+    <operator id="RateMixer" spec="snap.operators.RateMixer" coalescenceRate="@coalescenceRate" scaleFactors="0.25" tree="@Tree.BOX_popFilt_biallelic_variant_withOG" weight="1.0"/>
+
+    <logger id="tracelog" fileName="run1.log" logEvery="1000" model="@posterior">
+        <log idref="posterior"/>
+        <log idref="likelihood"/>
+        <log idref="prior"/>
+        <log id="ThetaLogger" spec="snap.ThetaLogger" coalescenceRate="@coalescenceRate"/>
+        <log id="TreeHeightLogger" spec="beast.evolution.tree.TreeHeightLogger" tree="@Tree.BOX_popFilt_biallelic_variant_withOG"/>
+    </logger>
+
+    <logger id="screenlog" fileName="run1_logfile.txt" logEvery="1000">
+        <log idref="posterior"/>
+        <log id="ESS.0" spec="util.ESS" arg="@posterior"/>
+        <log idref="likelihood"/>
+        <log idref="prior"/>
+    </logger>
+
+    <logger id="treelog" fileName="run1.trees" logEvery="1000" mode="tree">
+        <log id="TreeWithMetaDataLogger.BOX_popFilt_biallelic_variant_withOG" spec="beast.evolution.tree.TreeWithMetaDataLogger" tree="@Tree.BOX_popFilt_biallelic_variant_withOG">
+            <metadata id="theta" spec="snap.RateToTheta" coalescenceRate="@coalescenceRate"/>
+        </log>
+    </logger>
+
+</mcmc>
+</run>
+
+</beast>
