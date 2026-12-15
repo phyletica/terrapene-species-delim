@@ -4,7 +4,7 @@ set -euo pipefail
 shopt -s nullglob
 
 xml_prefix="hemi"
-burnin=20           # Percent, per run
+burnin=10           # Percent, per run
 epsilon=1e-4        # Needs to match setting used in speedemon analyses
 
 project_dir=".."    # Must run this script from its directory
